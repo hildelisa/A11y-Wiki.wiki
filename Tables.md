@@ -14,6 +14,24 @@ Headers cells must be marked up with `<th>`
 ### Caption & Summary
 Captions and summaries provide information that can help users find, navigate, and understand tables. 
 * A **caption** functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
+
+Example of caption: The `<caption>` element is placed directly as a child of the `<table>` element.
+> CODE SNIPPET:
+<table>
+  <caption>Concerts</caption>
+  <tr>
+    <th>Date</th>
+    <th>Event</th>
+    <th>Venue</th>
+  </tr>
+  <tr>
+    <td>12 Feb</td>
+    <td>Waltz with Strauss</td>
+    <td>Main Hall</td>
+  </tr>
+  […]
+</table>
+
 * A **summary** conveys information about the organization of the data in a table and helps to navigate it. A summary is usually only needed for complex tables.
 
 
