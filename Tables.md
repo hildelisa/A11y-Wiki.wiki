@@ -1,7 +1,7 @@
 ## Data Tables
 Data tables are used to organize data in a logical way. Accessible tables need HTML markup that indicates header cells, data cells, and defines their relationship. This information is used to assistive technologies to provide context to users.
 
-Header cell must be marked up with `<th>`
+Headers cells must be marked up with `<th>`
 
 ### Tables with one header
 
@@ -12,6 +12,10 @@ Header cell must be marked up with `<th>`
 ### Tables with multi-level headers
 
 ### Caption & Summary
+Captions and summaries provide information that can help users find, navigate, and understand tables. 
+* A **caption** functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
+* A **summary** conveys information about the organization of the data in a table and helps to navigate it. A summary is usually only needed for complex tables.
+
 
 ## Layout Tables
 As a general rule, tables aren´t meant to be used for layout purposes. A best practice is to use Cascading Style Sheets (CSS) for visual presentation.
