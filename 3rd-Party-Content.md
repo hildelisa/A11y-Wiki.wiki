@@ -1,4 +1,4 @@
-# 3rd Party Content
+## Content considerations and 3rd party responsibilities
 * Video: Provide audio descriptions, transcripts, and captioning for video.
 * Audio: Provide transcripts for audio.
 * Images Provide meaningful alt text for all <img> tags.
