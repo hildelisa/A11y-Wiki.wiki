@@ -7,4 +7,4 @@ This information is designed to be used mostly for web developers but it will be
 * **Content authors** to learn concepts and techniques for preparing their content in an accessible way.
 * **A11y trainers** to illustrated examples to teach how to develop an accessible web page.
 
- 
+ All material is based on [WCAG 2.0](https://www.w3.org/TR/WCAG20/) or [WCAG 2.1](https://www.w3.org/TR/WCAG21/) 
