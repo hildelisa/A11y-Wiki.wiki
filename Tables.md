@@ -16,7 +16,6 @@ Captions and summaries provide information that can help users find, navigate, a
 * A **caption** functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
 
 Example of caption: The `<caption>` element is placed directly as a child of the `<table>` element.
-> CODE SNIPPET:
 <table>
   <caption>Concerts</caption>
   <tr>
@@ -26,11 +25,10 @@ Example of caption: The `<caption>` element is placed directly as a child of the
   </tr>
   <tr>
     <td>12 Feb</td>
-    <td>Waltz with Strauss</td>
-    <td>Main Hall</td>
-  </tr>
-  […]
-</table>
+     <td>Waltz with Strauss</td>
+     <td>Main Hall</td>
+   </tr>
+ </table>
 
 * A **summary** conveys information about the organization of the data in a table and helps to navigate it. A summary is usually only needed for complex tables.
 
