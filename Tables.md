@@ -4,13 +4,95 @@ Data tables are used to organize data in a logical way. Accessible tables need H
 Headers cells must be marked up with `<th>`, and data cells with <td> to make tables accessible. For more complex tables, explicit associations may be needed using `scope`, `id`, and `headers` attributes.
 
 ### Tables with one header
-For tables with content that is easy to distinguish, mark up header cells with <th> and data cells with <td> elements.
+For tables with content that is easy to distinguish, mark up header cells with `<th>` and data cells with `<td>` elements.
 This type of table that has one simple header for rows or one simple header for columns.
 
 #### Example 1: Table with unambiguous data
+The following table of concerts has the cells in the first row marked up using the `<th>` element. This is only acceptable because it is such a small table and the data itself is distinctly different in each column so that the relationship between the header and data cells is evident.
+<table>
+	<tr>
+		<th>Date</th>
+		<th>Event</th>
+		<th>Venue</th>
+	</tr>
+	<tr>
+		<td>12 February</td>
+		<td>Waltz with Strauss</td>
+		<td>Main Hall</td>
+	</tr>
+	<tr>
+		<td>24 February</td>
+		<td>The Obelisks</td>
+		<td>West Wing</td>
+	</tr>
+</table>
 
+```
+<table>
+	<tr>
+		<th>Date</th>
+		<th>Event</th>
+		<th>Venue</th>
+	</tr>
+	<tr>
+		<td>12 February</td>
+		<td>Waltz with Strauss</td>
+		<td>Main Hall</td>
+	</tr>
+	[…]
+</table>
+```
 #### Example 2: Table with ambiguous content or with both column and row headings
+In this example, the data (first name, last name, and city) can’t be distinguished from one another without knowing which header each corresponds to. The `scope` attribute with the value `col` defines the direction of the header cells and associates them with the corresponding data cells. The `scope` attribute is also needed for larger tables with one header row or column.
+<table>
+  <caption>Teddy bear collectors:</caption>
+  <tr>
+    <th scope="col">Last Name</th>
+    <th scope="col">First Name</th>
+    <th scope="col">City</th>
+  </tr>
+  <tr>
+    <td>Phoenix</td>
+    <td>Imari</td>
+    <td>Henry</td>
+  </tr>
+  <tr>
+    <td>Zeki</td>
+    <td>Rome</td>
+    <td>Min</td>
+  </tr>
+  <tr>
+    <td>Apirka</td>
+    <td>Kelly</td>
+    <td>Brynn</td>
+  </tr>
+</table>
 
+```
+<table>
+  <caption>Teddy bear collectors:</caption>
+  <tr>
+    <th scope="col">Last Name</th>
+    <th scope="col">First Name</th>
+    <th scope="col">City</th>
+  </tr>
+  <tr>
+    <td>Phoenix</td>
+    <td>Imari</td>
+    <td>Henry</td>
+  </tr>
+  <tr>
+    <td>Zeki</td>
+    <td>Rome</td>
+    <td>Min</td>
+  </tr>
+  <tr>
+    <td>Apirka</td>
+    <td>Kelly</td>
+    <td>Brynn</td>
+  </tr>
+</table>
+```
 
 ### Tables with two headers
 
