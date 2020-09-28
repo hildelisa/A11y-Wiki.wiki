@@ -7,7 +7,11 @@ Headers cells must be marked up with `<th>`, and data cells with <td> to make ta
 For tables with content that is easy to distinguish, mark up header cells with <th> and data cells with <td> elements.
 This type of table that has one simple header for rows or one simple header for columns.
 
-#### Example 1:
+#### Example 1: Table with header cells in the top row only
+
+#### Example 2: Table with header cells in the first column only
+
+#### Example 3: Table with ambiguous data
 
 ### Tables with two headers
 
