@@ -7,20 +7,15 @@ This tutorial demonstrates how to provide appropriate text alternatives based on
 Informative images convey a simple concept or information that can be expressed in a short phrase or sentence.
 #### Example of informative images
 <p>
-	<img src="phone.png" alt="Telephone:"> 0123 456 7890
+![Phone](https://www.w3.org/WAI/tutorials/img/phone-3baeb911.png)	<img src="phone.png" alt="Telephone:"> 0123 456 7890
 </p>
-<p>
-	<img src="fax.png" alt="Fax:"> 0123 456 7891
-</p>
-![Phone](https://www.w3.org/WAI/tutorials/img/phone-3baeb911.png)
+
 
 ```
 <p>
 <img src="phone.png" alt="Telephone:"> 0123 456 7890
 </p>
-<p>
-<img src="fax.png" alt="Fax:"> 0123 456 7891
-</p>
+
 ```
 
 ### Decorative images
