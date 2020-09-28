@@ -12,6 +12,16 @@ Informative images convey a simple concept or information that can be expressed 
 <p>
 	<img src="fax.png" alt="Fax:"> 0123 456 7891
 </p>
+![Push the cap down and turn it counter-clockwise (from right to left)](https://www.w3.org/WAI/tutorials/img/counter-clockwise-541e1b2e.jpg)
+
+```
+<p>
+<img src="phone.png" alt="Telephone:"> 0123 456 7890
+</p>
+<p>
+<img src="fax.png" alt="Fax:"> 0123 456 7891
+</p>
+```
 
 ### Decorative images
 Decorative images don’t add information to the content of a page. For example, the information provided by the image might already be given using adjacent text, or the image might be included to make the website more visually attractive.
