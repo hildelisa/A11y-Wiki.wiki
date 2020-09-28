@@ -4,6 +4,10 @@ Data tables are used to organize data in a logical way. Accessible tables need H
 Headers cells must be marked up with `<th>`, and data cells with <td> to make tables accessible. For more complex tables, explicit associations may be needed using `scope`, `id`, and `headers` attributes.
 
 ### Tables with one header
+For tables with content that is easy to distinguish, mark up header cells with <th> and data cells with <td> elements.
+This type of table that has one simple header for rows or one simple header for columns.
+
+#### Example 1:
 
 ### Tables with two headers
 
@@ -15,7 +19,7 @@ Headers cells must be marked up with `<th>`, and data cells with <td> to make ta
 Captions and summaries provide information that can help users find, navigate, and understand tables. 
 * A **caption** functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
 
-**Example of caption**: The `<caption>` element is placed directly as a child of the `<table>` element.
+#### Example of caption: The <caption> element is placed directly as a child of the <table> element.
 <table>
   <caption>Concerts</caption>
   <tr>
