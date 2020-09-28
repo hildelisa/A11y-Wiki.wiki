@@ -29,6 +29,21 @@ Example of caption: The `<caption>` element is placed directly as a child of the
      <td>Main Hall</td>
    </tr>
  </table>
+```python
+<table>
+<caption>Concerts</caption>
+<tr>
+<th>Date</th>
+<th>Event</th>
+<th>Venue</th>
+</tr>
+<tr>
+<td>12 Feb</td>
+<td>Waltz with Strauss</td>
+<td>Main Hall</td>
+</tr>
+</table>
+```
 
 * A **summary** conveys information about the organization of the data in a table and helps to navigate it. A summary is usually only needed for complex tables.
 
