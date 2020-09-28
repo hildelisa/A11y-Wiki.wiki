@@ -95,14 +95,74 @@ In this example, the data (first name, last name, and city) can’t be distingui
 ```
 
 ### Tables with two headers
+tables that have a simple row header and a simple column header. In such tables, the relationship between the headers and data cells becomes quickly ambiguous. For such tables, use the `<th>` element to identify the header cells and the `scope` attribute to declare the direction of each header. The `scope` attribute can be set to `row` or `col` to denote that a header applies to the entire row or column, respectively.
 
-### Tables with irregular headers 
+#### Example 1: Table with header cells in the top row and first column
+<table>
+  <caption>Delivery slots:</caption>
+  <tr>
+    <td></td>
+    <th scope="col">Monday</th>
+    <th scope="col">Tuesday</th>
+    <th scope="col">Wednesday</th>
+    <th scope="col">Thursday</th>
+    <th scope="col">Friday</th>
+  </tr>
+  <tr>
+    <th scope="row">09:00 - 11:00</th>
+    <td>Closed</td>
+    <td>Open</td>
+    <td>Open</td>
+    <td>Closed</td>
+    <td>Closed</td>
+  </tr>
+  <tr>
+    <th scope="row">11:00 - 13:00</th>
+    <td>Open</td>
+    <td>Open</td>
+    <td>Closed</td>
+    <td>Closed</td>
+    <td>Closed</td>
+  </tr>
+</table>
+
+```
+<table>
+  <caption>Delivery slots:</caption>
+  <tr>
+    <td></td>
+    <th scope="col">Monday</th>
+    <th scope="col">Tuesday</th>
+    <th scope="col">Wednesday</th>
+    <th scope="col">Thursday</th>
+    <th scope="col">Friday</th>
+  </tr>
+  <tr>
+    <th scope="row">09:00 - 11:00</th>
+    <td>Closed</td>
+    <td>Open</td>
+    <td>Open</td>
+    <td>Closed</td>
+    <td>Closed</td>
+  </tr>
+  <tr>
+    <th scope="row">11:00 - 13:00</th>
+    <td>Open</td>
+    <td>Open</td>
+    <td>Closed</td>
+    <td>Closed</td>
+    <td>Closed</td>
+  </tr>
+</table>
+```
+In the header row, the `col` value for `scope` associates each header cell with the data cells in the column. In the header column, the `row` value associates the individual headers with their rows. Without this information, some users would not easily understand the relationship between header and data cells. In the example below, the “Open” and “Closed” labels are only useful if they can be assigned to a particular day and time.
 
 ### Tables with multi-level headers
 
 ### Caption & Summary
 Captions and summaries provide information that can help users find, navigate, and understand tables. 
-* A **caption** functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
+#### A **caption** 
+functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
 
 #### Example of caption: The caption element is placed directly as a child of the table element.
 <table>
@@ -135,12 +195,21 @@ Captions and summaries provide information that can help users find, navigate, a
 </table>
 ```
 
-* A **summary** conveys information about the organization of the data in a table and helps to navigate it. A summary is usually only needed for complex tables.
-#### Approach 1: Nesting summary inside the caption element
+#### A **summary** 
+conveys information about the organization of the data in a table and helps to navigate it. A summary is usually only needed for complex tables.
 
-#### Approach 2: Using aria-describedby to provide a table summary
+##### Approach 1: Nesting summary inside the caption element
 
-#### Approach 3: Using the summary attribute
+##### Approach 2: Using `aria-describedby` to provide a table summary
+In this approach, an element with an `id` attribute is associated with a summary by using the `aria-describedby` attribute of the table. Any element with a unique `id` attribute can be used as a summary for a table in this way.
+
+```
+<p id="tblDesc">Column one has the location and size of accommodation, other columns show the type and number of properties available.</p>
+<table aria-describedby="tblDesc">
+[…]
+```
+
+##### Approach 3: Using the summary attribute
 
 
 ## Layout Tables
