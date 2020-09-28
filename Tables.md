@@ -275,7 +275,7 @@ If implemented this way, the summary is available to visual users as well.
 <table>
 <caption>
 Availability of holiday accommodation <br>
-<span>_Column one has the location and size of accommodation, other columns show the type and number of properties available_</span>
+<span>Column one has the location and size of accommodation, other columns show the type and number of properties available</span>
 </caption>
 <thead>
     <tr>
@@ -385,11 +385,8 @@ CODE SNIPPET:
 
 ##### Approach 2: Using `aria-describedby` to provide a table summary
 In this approach, an element with an `id` attribute is associated with a summary by using the `aria-describedby` attribute of the table. Any element with a unique `id` attribute can be used as a summary for a table in this way.
-<table>
-<caption>
-Availability of holiday accommodation <br>
-<span>_Column one has the location and size of accommodation, other columns show the type and number of properties available_</span>
-</caption>
+<p id="tblDesc">Column one has the location and size of accommodation, other columns show the type and number of properties available.</p>
+<table aria-describedby="tblDesc">
 <thead>
     <tr>
         <td></td>
