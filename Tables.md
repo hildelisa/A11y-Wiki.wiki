@@ -1,7 +1,7 @@
 ## Data Tables
 Data tables are used to organize data in a logical way. Accessible tables need HTML markup that indicates header cells, data cells, and defines their relationship. This information is used to assistive technologies to provide context to users.
 
-Headers cells must be marked up with `<th>`
+Headers cells must be marked up with `<th>`, and data cells with <td> to make tables accessible. For more complex tables, explicit associations may be needed using `scope`, `id`, and `headers` attributes.
 
 ### Tables with one header
 
