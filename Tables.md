@@ -15,7 +15,7 @@ Headers cells must be marked up with `<th>`
 Captions and summaries provide information that can help users find, navigate, and understand tables. 
 * A **caption** functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
 
-Example of caption: The `<caption>` element is placed directly as a child of the `<table>` element.
+**Example of caption**: The `<caption>` element is placed directly as a child of the `<table>` element.
 <table>
   <caption>Concerts</caption>
   <tr>
@@ -47,6 +47,11 @@ Example of caption: The `<caption>` element is placed directly as a child of the
 ```
 
 * A **summary** conveys information about the organization of the data in a table and helps to navigate it. A summary is usually only needed for complex tables.
+#### Approach 1: Nesting summary inside the caption element
+
+#### Approach 2: Using aria-describedby to provide a table summary
+
+#### Approach 3: Using the summary attribute
 
 
 ## Layout Tables
