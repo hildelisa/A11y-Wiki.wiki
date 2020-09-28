@@ -42,7 +42,7 @@ The following table of concerts has the cells in the first row marked up using t
 	[…]
 </table>
 ```
-#### Example 2: Table with ambiguous content or with both column and row headings
+#### Example 2: Table with ambiguous content
 In this example, the data (first name, last name, and city) can’t be distinguished from one another without knowing which header each corresponds to. The `scope` attribute with the value `col` defines the direction of the header cells and associates them with the corresponding data cells. The `scope` attribute is also needed for larger tables with one header row or column.
 <table>
   <caption>Teddy bear collectors:</caption>
