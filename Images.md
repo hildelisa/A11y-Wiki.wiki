@@ -12,7 +12,7 @@ Informative images convey a simple concept or information that can be expressed 
 <p>
 	<img src="fax.png" alt="Fax:"> 0123 456 7891
 </p>
-![Push the cap down and turn it counter-clockwise (from right to left)](https://www.w3.org/WAI/tutorials/img/counter-clockwise-541e1b2e.jpg)
+![Phone](https://www.w3.org/WAI/tutorials/img/phone-3baeb911.png)
 
 ```
 <p>
