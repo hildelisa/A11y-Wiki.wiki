@@ -272,9 +272,10 @@ conveys information about the organization of the data in a table and helps to n
 This complex table shows availability of different types and sizes of accommodation in two separate locations. The `<caption>` element acts as a heading of the table and provides the summary that describes the composition of the table as well.
 If implemented this way, the summary is available to visual users as well.
 
-<table summary="Column one has the location and size of accommodation, other columns show the type and number of properties available">
+<table>
 <caption>
-    Availability of holiday accommodation
+Availability of holiday accommodation <br>
+<span>_Column one has the location and size of accommodation, other columns show the type and number of properties available_</span>
 </caption>
 <thead>
     <tr>
@@ -375,8 +376,79 @@ If implemented this way, the summary is available to visual users as well.
 </tbody>
 </table>
 
+```
+CODE SNIPPET:
+<caption>Availability of holiday accommodation <br>
+  <span>Column one has the location and size of accommodation, other columns show the type and number of properties available</span>
+</caption>
+```
+
 ##### Approach 2: Using `aria-describedby` to provide a table summary
 In this approach, an element with an `id` attribute is associated with a summary by using the `aria-describedby` attribute of the table. Any element with a unique `id` attribute can be used as a summary for a table in this way.
+<table>
+<caption>
+Availability of holiday accommodation <br>
+<span>_Column one has the location and size of accommodation, other columns show the type and number of properties available_</span>
+</caption>
+<thead>
+    <tr>
+        <td></td>
+        <th id="stud" scope="col">
+            Studio
+        </th>
+        <th id="apt" scope="col">
+            <abbr title="Apartment">Apt</abbr>
+        </th>
+        <th id="chal" scope="col">
+            Chalet
+        </th>
+        <th id="villa" scope="col">
+            Villa
+        </th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <th id="par" class="span" colspan="5" scope="colgroup">
+            Paris
+        </th>
+    </tr>
+    <tr>
+        <th headers="par" id="pbed1">
+            1 bedroom
+        </th>
+        <td headers="par pbed1 stud">
+            11
+        </td>
+        <td headers="par pbed1 apt">
+            20
+        </td>
+        <td headers="par pbed1 chal">
+            25
+        </td>
+        <td headers="par pbed1 villa">
+            23
+        </td>
+    </tr>
+    <tr>
+        <th headers="par" id="pbed2">
+            2 bedroom
+        </th>
+        <td headers="par pbed2 stud">
+            -
+        </td>
+        <td headers="par pbed2 apt">
+            43
+        </td>
+        <td headers="par pbed2 chal">
+            52
+        </td>
+        <td headers="par pbed2 villa">
+            32
+        </td>
+    </tr>
+</tbody>
+</table>
 
 ```
 <p id="tblDesc">Column one has the location and size of accommodation, other columns show the type and number of properties available.</p>
