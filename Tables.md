@@ -19,7 +19,7 @@ This type of table that has one simple header for rows or one simple header for 
 Captions and summaries provide information that can help users find, navigate, and understand tables. 
 * A **caption** functions like a heading for a table. Captions help users to find a table and understand what it´s about and decide if they want to read. The caption is provided by the `<caption>` element.
 
-#### Example of caption: The <caption> element is placed directly as a child of the <table> element.
+#### Example of caption: The caption element is placed directly as a child of the table element.
 <table>
   <caption>Concerts</caption>
   <tr>
